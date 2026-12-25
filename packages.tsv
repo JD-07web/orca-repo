@@ -1,0 +1,2 @@
+orca-image https://raw.githubusercontent.com/JD-07web/orca-repo/main/orca.jpg echo "Saved to"
+fdm https://github.com/JD-07web/orca-repo/releases/download/v0.1/freedownloadmanager.rpm sudo dnf install -y
